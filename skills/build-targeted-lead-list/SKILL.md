@@ -4,7 +4,7 @@ description: >
   End-to-end workflow to search for prospects, preview results, refine criteria, and create a confirmed lead list in Amplemarket.
 metadata:
   author: amplemarket
-  version: "1.0.4"
+  version: "1.0.5"
   category: "Prospecting & Lead Generation"
 compatibility: Requires Amplemarket MCP server
 ---
@@ -69,7 +69,7 @@ Guide the user through building a lead list from scratch. This is a multi-step, 
 
 ### Important Notes
 
-- The `leads` array in `create_lead_list` supports a maximum of 10,000 entries.
+- The `leads` array in `create_lead_list` and `add_leads_to_lead_list` supports a maximum of 5,000 entries per call.
 - Always show a preview before creating the list. Never create without user confirmation.
 - When using `add_leads_to_lead_list`, include the `lead_list_id` from the create response.
 - If the user provides a ready-made list of LinkedIn URLs or emails, skip the search step and go directly to list creation.
